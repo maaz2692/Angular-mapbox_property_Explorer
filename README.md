@@ -63,8 +63,8 @@ src/
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/maaz2692/mapbox.git
-cd mapbox
+git clone https://github.com/maaz2692/Angular-mapbox_property_Explorer.git
+cd Angular-mapbox_property_Explorer
 ```
 
 ## Install Dependencies
